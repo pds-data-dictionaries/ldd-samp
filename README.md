@@ -7,19 +7,21 @@
    potentially mysterious cases.
 -->
 
-# {Sample} ({samp:}) {Discipline} Dictionary
+# Sample (samp:) Discipline Dictionary
 <!-- EXAMPLES
    Spectral (sp:) Discipline Dictionary
    DART Mission (dart:) Local Dictionary
 -->
 
-The {dictionary name} dictionary provides classes and attributes for
-{brief functional description}
+The Sample dictionary provides classes and attributes for 
+characterizing returned and analog physical samples.
 
-### Steward
-{Thomas Cornet} ({@tcornet}), {ESA PSA}
-{Kerstin Lehnert} ({@klehnert55}), {Astromaterials Data System}
-{Abigail Knight} ({@alknight-wustl}), {PDS Geosciences Node}
+### Stewards
+Thomas Cornet (@tcornet), ESA PSA
+
+Kerstin Lehnert (@klehnert55), Astromaterials Data System
+
+Abigail Knight (@alknight-wustl), PDS Geosciences Node
 <!-- EXAMPLE
      Anne Raugh (@acraugh), Small Bodies Node (SBN)
 -->
@@ -30,7 +32,7 @@ The {dictionary name} dictionary provides classes and attributes for
 does not, edit the sentence and link accordingly. -->
 The User's Guide and detailed documentation for using this dictionary in
 label design and processing
-are located at https://pds-data-dictionaries.github.io/{ldd-samp}.
+are located at https://pds-data-dictionaries.github.io/ldd-samp.
 <!-- EXAMPLE
      are located at https://pds-data-dictionaries.github.io/ldd-template.
 -->
@@ -57,7 +59,7 @@ are located at https://pds-data-dictionaries.github.io/{ldd-samp}.
        * Review the [Change Log] (ChangeLog.md)
        * Review the [Change Log] (src/CHANGELOG.md)
 -->     
-* Download dictionary files from the [PDS Data Dictionaries Page](https://pds.nasa.gov/datastandards/dictionaries/#{dictionary prefix})
+* Download dictionary files from the [PDS Data Dictionaries Page](https://pds.nasa.gov/datastandards/dictionaries/#samp)
 * On [GitHub](../../releases/latest)
 * Review the [Change log]({change log file name})
 
@@ -94,7 +96,7 @@ GitHub repo URL.-->
 
 There is a common place to request enhancements and report problems for
 any PDS-curated dictionary - the [PDS4 Issue Repo](https://github.com/pds-data-dictionaries/PDS4-LDD-Issue-Repo/issues/new/choose).
-Search for the \[{ldd-samp}\] update request block and click the green
+Search for the \[ldd-samp\] update request block and click the green
 "Get Started" button.
 
 ## Contribute Code or documentation
@@ -131,7 +133,7 @@ You will need to install *[LDDTool]* (https://nasa-pds.github.io/pds4-informatio
 you can manually run [LDDTool](https://nasa-pds.github.io/pds4-information-model/model-lddtool/index.html) on the IngestLDD using the following command:
 
 ```
-lddtool -lpsnJ {Ingest_LDD_SAMPLE_1000}.xml
+lddtool -lpsnJ Ingest_LDD_SAMPLE_1000.xml
 ```
 
 # Generating Namespace Documentation
