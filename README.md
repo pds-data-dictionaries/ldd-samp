@@ -79,6 +79,17 @@ subdirectories for development versions and releases.
 using this namespace.
 * **[.github](.github)/** - This (possibly hidden) directory contains
 internal files used to manage the automated build processes.
+* **[development](development)/** - Background material, review notes,
+  draft schemas, and meeting documents for developing the Sample LDD. Not
+  used by the build. See [development/README.md](development/README.md).
+* **[docs](docs)/** - Sphinx source for the documentation site published to
+  GitHub Pages.
+
+Top-level files:
+* **[pds4_versions.txt](pds4_versions.txt)** - PDS4 Information Model
+  versions that CI builds the LDD against, one per line (currently 1.22.0.0
+  and 1.27.0.0).
+* **[LICENSE](LICENSE)** - Apache License 2.0.
 
 
 The `main` branch is where you should merge your final changes to documentation and LDD structure.
